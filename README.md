@@ -45,15 +45,16 @@ El tono debe ser profesional, con visión de desarrollo regional y análisis de 
 **Paso 3:**
 * Abre el Procesador de texto de Microsoft y crea un archivo.
   _Debes respetar la siguiente consigna_
-* Crea un documento llamado  Comportamiento_Fabricas_Indumentaria_Escolar y agrega o importa o pega lo generado en perplexity. (_**Recuerda** que puedes usar cualquier criterio para llevar el texto pre-formateado a Documentos de google._)
-* FORMATEA SEGUN LAS SIGUIENTES CONSIGNAS:  
+* Crea un documento llamado  Comportamiento_Fabricas_Indumentaria_Escolar y agrega o importa o pega lo generado en perplexity.
+
+  * FORMATEA SEGUN LAS SIGUIENTES CONSIGNAS:  
 > * Primer página debe ser la Portada. * Sección 1, Portada
 > * Segunda página estará la Tabla de Contenido o Indice. * Sección 2, Indice o Tabla de Contenido
 > * Tercera página debe empezar todo el cuerpo del texto. * Sección 2, Cuerpo del texto
 
 * **REPASA LOS SIGUIENTE PUNTOS PARA VERIFICAR QUE HAS AGREGADO TODOS LOS DETALLES:**
 > * Recuerda colocar el encabezado y pie de pagina en los lugares indicados.
-> * ---> Texto del encabezado: Examen Febrero/Marzo Informática 2026
+> * ---> Texto del encabezado: Modulo Word Informática 2026
 > * ---> Pie de Página: Número de Pagina en margen derecho. **Recuerda:** La Portada no debe tener número de página.
 > * Recuerda armar la tabla de contenido y la nota al pie
 > * ---> Sobre nota al pie, el texto a colocar: Utilizo Perplexity y herramientas IA para texto del examen.
