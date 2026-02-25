@@ -4,6 +4,7 @@
 
 **Para proyecto es necesario tener:**
 * abierto tu usuario de google,
+* abierto Word en PC local,
 * abierto tu usuario en [[perplexity.ai](https://www.perplexity.ai/)]
 
 ## El proyecto trata sobre generación de información para la toma de decisiones. 
